@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://bjsntifsiuisnvkpgtoi.supabase.co; img-src data:; base-uri 'none'; form-action 'none'">
+<title>FCB Geburtstagskalender · Privat</title>
+<style>
+:root{--red:#c8102e;--dark:#760f24;--ink:#221c22;--muted:#6d666b;--line:#e6dfe2;--bg:#f7f5f4;--gold:#e5b95e;--green:#246849;--shade:0 12px 35px #6515290b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer;min-height:44px;border:1px solid var(--line);border-radius:11px;padding:10px 15px;background:white;color:var(--ink);font-weight:650}button:hover{background:#fbecf0}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e5b95e;outline-offset:2px}button.primary{background:var(--red);color:white;border-color:var(--red)}button.primary:hover{background:var(--dark)}button.danger{color:#a4162b}button:disabled{opacity:.5;cursor:not-allowed}input,select{width:100%;border:1px solid #ccbec5;border-radius:10px;padding:11px 12px;background:white;color:var(--ink);min-height:44px}input[type=checkbox]{width:18px;min-height:18px;accent-color:var(--red)}label{display:block;font-weight:650;margin-bottom:6px}p{margin:0 0 12px}h1,h2,h3{line-height:1.15;margin:0 0 12px}h1{font-size:clamp(27px,4vw,40px);letter-spacing:-.7px}h2{font-size:24px;letter-spacing:-.45px}h3{font-size:18px}small,.muted{color:var(--muted)}[hidden]{display:none!important}.hero{background:linear-gradient(112deg,#9b0928,#c8102e 75%,#9f0b22);color:white;padding:28px 20px;position:relative;overflow:hidden;border-bottom:4px solid var(--gold)}.hero:after{content:"";position:absolute;right:-50px;top:-95px;height:340px;width:340px;border:2px solid #ffffff25;border-radius:50%;box-shadow:0 0 0 22px #ffffff10,0 0 0 44px #ffffff0b;pointer-events:none}.hero-inner{max-width:1100px;margin:auto;position:relative;z-index:1}.brand{display:flex;align-items:center;gap:12px;margin-bottom:16px}.mark{width:50px;height:50px;display:grid;place-items:center;border:2px solid #fff9;border-radius:15px;background:linear-gradient(135deg,#fff1,transparent);font-size:26px}.eyebrow{font-weight:700;font-size:12px;letter-spacing:1.8px;text-transform:uppercase;color:#fff4d8}.hero p{color:#fff3f4;margin-bottom:0}.wrap{max-width:1100px;padding:22px 18px 48px;margin:auto}.panel{background:white;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shade);padding:20px;margin-bottom:16px}.setup{max-width:600px;margin:0 auto}.status{border:1px solid #cfe0d5;background:#f0f8f3;border-radius:12px;color:#235d43;padding:12px 14px;display:flex;gap:10px;align-items:center}.status.warn{border-color:#f0d7b4;background:#fff7e6;color:#80520e}.status.err{border-color:#f2c9d0;background:#fff0f2;color:#8f1328}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.actions>*{flex:0 0 auto}.field{margin:15px 0}.filelabel{border:2px dashed #d3b2bb;border-radius:12px;background:#fff8f9;padding:16px;margin:12px 0}input[type=file]{padding:6px;font-size:14px}.topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}.topbar h2{margin-bottom:5px}.months{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}.month{text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-height:92px;padding:14px;background:#fff;border:1px solid var(--line);border-radius:14px}.month strong{font-size:17px}.month small{font-weight:500}.month.active{background:#fff0f2;border-color:var(--red);color:var(--red);box-shadow:inset 4px 0 var(--red)}.datecards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.day{padding:16px;border:1px solid var(--line);border-radius:14px;background:white;min-width:0}.daytop{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px;flex-wrap:wrap}.daytop strong{font-size:19px;color:var(--red)}.daytop button,.name-row button{font-size:13px;padding:7px 10px;min-height:36px}.name-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid #f1ecef}.name-row:last-child{border-bottom:0}.name-row span{overflow-wrap:anywhere;min-width:0}.note{font-size:13px;background:#fff5d8;border:1px solid #ebd294;color:#6b4c15;border-radius:8px;padding:8px;margin:10px 0}.admin{color:var(--dark);font-size:12px;font-weight:700;background:#f9e3e7;padding:3px 8px;border-radius:9px;display:inline-block;margin-bottom:6px}.lat{margin-top:14px;border-top:1px solid var(--line);padding-top:14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.lat strong{display:block;font-size:17px}.filter{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.filter input{flex:1 1 190px}.yearbox{display:flex;align-items:center;gap:8px}.yearbox select{width:auto}.subhead{margin:18px 0 12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}.subhead h2{margin:0}.center{text-align:center}.fine{font-size:13px;color:var(--muted)}dialog{width:min(520px,calc(100% - 24px));border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 22px 70px #10020b4d;color:var(--ink)}dialog::backdrop{background:#24121c80}.toast{position:fixed;left:50%;bottom:22px;background:#231a20;color:white;transform:translateX(-50%);padding:12px 18px;border-radius:10px;max-width:90%;z-index:99;box-shadow:0 8px 20px #0002}.history{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}.histrow{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:10px;padding:8px}.histrow button{font-size:13px}.count{font-size:13px;color:var(--muted);font-weight:500}.spacer{flex:1}.section-label{font-size:13px;font-weight:700;letter-spacing:.5px;color:var(--muted);margin-bottom:8px}.foot{margin-top:24px;text-align:center;color:#8e7c84;font-size:13px}.warnlist{font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere;margin-bottom:12px}.emptymsg{margin:8px 0;color:var(--muted)}@media(max-width:700px){.months{grid-template-columns:repeat(2,minmax(0,1fr))}.datecards{grid-template-columns:1fr}.wrap{padding:16px 12px 40px}.hero{padding:22px 14px}.panel{padding:16px}.month{min-height:78px}.hero-inner h1{font-size:30px}.day{padding:13px}.lat{flex-direction:column}.topbar .actions{width:100%}.topbar .actions>*{flex:1 1 auto}}@media print{.hero,.panel,.day{box-shadow:none}.actions,button,.filter,.months,.toast{display:none!important}.datecards{grid-template-columns:1fr 1fr}.day{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="hero-inner"><div class="brand"><div class="mark" aria-hidden="true">🎂</div><div><div class="eyebrow">Mia san mia · Privat</div><div>Rot wie Blut · Weiß wie Schnee</div></div></div><h1>FCB Geburtstagskalender <span id="headerYear">2027</span></h1><p>Deine rot-weiße Geburtstagsfamilie.</p></div></header>
+<main class="wrap">
+<section id="gate" class="panel setup">
+<h2>Privater Zugang</h2>
+<p>Dein Geburtstagskalender für Handy und Laptop. Melde dich mit deinem persönlichen Konto an.</p>
+<div id="gateError" class="status err" role="alert" hidden></div>
+<div id="gateInfo" class="status" role="status" hidden></div>
+<form id="loginForm">
+<div class="field"><label for="email">E-Mail-Adresse</label><input id="email" type="email" autocomplete="username" required></div>
+<div class="field"><label for="password">Passwort</label><input id="password" type="password" autocomplete="current-password" required></div>
+<div class="actions"><button type="submit" class="primary" id="loginBtn">Anmelden</button><button type="button" id="registerBtn">Erstmalig einrichten</button></div>
+<p class="fine" style="margin-top:12px">Nur das bestätigte, freigegebene Konto erhält Zugriff auf die Geburtstagsdaten. Bei der Ersteinrichtung ein Passwort mit mindestens 12 Zeichen wählen und den Bestätigungslink per E-Mail öffnen.</p>
+</form>
+</section>
+<section id="app" hidden>
+  <section class="panel">
+    <div class="topbar"><div><h2>Monatsübersicht</h2><p class="muted" id="total"></p></div><div class="actions"><button class="primary" id="addHome">＋ Geburtstag</button><button id="backupOpen">Sicherungen</button><button id="refresh">Aktualisieren</button><button id="lock">Abmelden</button></div></div>
+    <div id="months" class="months"></div>
+    <div class="lat"><div><small>Zuletzt neu eingetragen</small><strong id="latest"></strong></div><div class="yearbox"><label for="year" style="margin:0">Kalenderjahr</label><select id="year"></select></div></div>
+    <div class="filter"><input type="search" id="search" placeholder="Name oder Datum suchen" aria-label="Geburtstagskind suchen"><button id="reviews">Offene Prüfungen</button><button id="dupes">Doppeleinträge</button></div>
+    <div id="saveStatus" class="status" style="margin-top:14px">🔒 Datenbank-Sicherung aktuell</div>
+  </section>
+  <section id="detail" hidden><div class="subhead"><h2 id="detailTitle"></h2><button id="backHome">↑ Zurück zur Startseite</button></div><div id="detailHint" class="muted" style="margin-bottom:12px"></div><div id="days" class="datecards"></div><button id="bottomHome" style="margin-top:16px;width:100%">↑ Zurück zur Startseite</button></section>
+  <div class="foot">Privater Dauerkalender · Mia san mia ❤️🤍</div>
+</section>
+</main>
+<dialog id="editDlg"><form id="editForm"><h2 id="editTitle">Geburtstag eintragen</h2><div class="field"><label for="editDate">Datum</label><select id="editDate" required></select></div><div class="field"><label for="editName">Name wie auf Facebook</label><input type="text" id="editName" maxlength="250" required></div><div id="dupeWarn" class="note" hidden><strong>Mögliche Doppeleinträge</strong><div id="dupeText" class="warnlist"></div><label style="display:flex;align-items:center;gap:8px"><input type="checkbox" id="allowDupe"> Trotzdem als eigenständige Person speichern</label></div><div id="editError" class="status err" hidden></div><div class="actions" style="margin-top:16px"><button class="primary" type="submit">Speichern</button><button type="button" id="editCancel">Abbrechen</button><span class="spacer"></span><button type="button" class="danger" id="remove" hidden>Entfernen</button></div></form></dialog>
+<dialog id="backupDlg"><h2>Automatische Sicherungen</h2><p class="muted">Jeder tatsächlich geänderte Stand bleibt als eigene Version erhalten. Beim Anschauen oder Kopieren wird keine neue Sicherung angelegt.</p><div id="backupInfo" class="status"></div><div class="actions" style="margin:14px 0"><button id="download" class="primary">Aktuelles Backup herunterladen</button></div><div class="section-label">Frühere Sicherungsstände</div><div id="history" class="history"></div><p class="fine">Downloads enthalten persönliche Daten. Bewahre sie nur privat und geschützt auf. Alte Versionen können als neue Version wiederhergestellt werden.</p><button id="backupClose">Schließen</button></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const months=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+const keys=Array.from({length:12},(_,i)=>Array.from({length:new Date(2028,i+1,0).getDate()},(_,j)=>String(j+1).padStart(2,'0')+'.'+String(i+1).padStart(2,'0')+'.')).flat();
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
+function button(label,fn,cls){const e=el('button',cls,label);e.type='button';e.addEventListener('click',fn);return e}
+function msg(text){clearTimeout(toastTimer);$('toast').textContent=text;$('toast').hidden=false;toastTimer=setTimeout(()=>$('toast').hidden=true,3500)}
+function err(id,text){$(id).textContent=text;$(id).hidden=!text}
+function safeDb(x){
+ if(!x||!x.days||typeof x.days!=='object'||Array.isArray(x.days))throw Error('Keine gültige Geburtstagsliste gefunden.');
+ if(!Number.isInteger(x.year)||x.year<2027||x.year>2100)throw Error('Ungültiges Kalenderjahr.');
+ let days={},notes={};
+ for(const k of keys){let a=x.days[k];if(!Array.isArray(a)||a.some(n=>typeof n!=='string'||!n.trim()||n.length>1000))throw Error('Ungültige oder fehlende Tagesliste: '+k);days[k]=a.slice();if(x.notes?.[k]!==undefined){if(typeof x.notes[k]!=='string')throw Error('Ungültiger Hinweis.');notes[k]=x.notes[k]}}
+ if(Object.keys(x.days).length!==keys.length)throw Error('Unerwartete Kalendertage.');
+ if(typeof x.last!=='string'||x.last.length>1000)throw Error('Ungültige letzte Eintragung.');
+ let admins={};if(x.admins&&typeof x.admins==='object'){for(const k of Object.keys(x.admins)){if(!keys.includes(k)||typeof x.admins[k]!=='string'||x.admins[k].length>250)throw Error('Ungültiger Admin-Eintrag.');admins[k]=x.admins[k]}}
+ return {days,notes,last:x.last,year:x.year,admins};
+}
+function summary(d){return Object.values(d.days).reduce((a,v)=>a+v.length,0)}
+
+const API='https://bjsntifsiuisnvkpgtoi.supabase.co';
+const KEY='sb_publishable_QkyYsOaWp3wp9StWqsbOiA_qh7Meu1o';
+let db=null,version=null,token=null,refreshToken=null,expiresAt=0,mode=0,editing=null,busy=false,idleTimer,toastTimer,session=0;
+function touch(){clearTimeout(idleTimer);if(db)idleTimer=setTimeout(lock,15*60*1000)}
+function gateInfo(s){$('gateInfo').textContent=s;$('gateInfo').hidden=!s}
+async function request(path,opts={},auth=false){
+ let h={'apikey':KEY,'Content-Type':'application/json',...opts.headers};
+ if(auth){if(!token)throw Error('Bitte neu anmelden.');if(Date.now()>expiresAt-60000&&refreshToken)await refreshSession();h.Authorization='Bearer '+token;}
+ const r=await fetch(API+path,{...opts,headers:h,cache:'no-store',credentials:'omit'});
+ let x=null;try{x=await r.json()}catch{}
+ if(!r.ok){const e=new Error(r.status===409?'Zwischenzeitlich wurde eine Änderung gespeichert. Bitte aktualisieren und erneut bearbeiten.':r.status===401?'Anmeldung ungültig oder abgelaufen. Bitte erneut anmelden.':r.status===403?'Kein Zugriff.':x?.msg||x?.message||x?.error_description||x?.error||('Serverfehler '+r.status));e.status=r.status;throw e}
+ return x;
+}
+function setSession(x){const a=x.session||x;if(!a.access_token)throw Error('E-Mail muss erst bestätigt werden.');token=a.access_token;refreshToken=a.refresh_token;expiresAt=Date.now()+(a.expires_in||3600)*1000}
+async function refreshSession(){const x=await request('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:JSON.stringify({refresh_token:refreshToken})});if(!db&&!token)throw Error('Abgemeldet.');setSession(x)}
+async function loadLatest(){
+ const r=await request('/rest/v1/calendar_versions?select=revision,calendar,created_at,change_reason&order=revision.desc&limit=1',{},true);
+ if(!Array.isArray(r)||!r.length)throw Error('Kein Zugriff auf den Kalender. Bitte mit dem bestätigten, freigegebenen Konto anmelden.');
+ return {row:r[0],data:safeDb(r[0].calendar)}
+}
+function openApp(data,row){db=data;version=row;mode=0;editing=null;$('gate').hidden=true;$('app').hidden=false;$('password').value='';$('search').value='';touch();render();updateStatus()}
+function updateStatus(){$('saveStatus').textContent='🔒 Gesichert · Version '+version.revision+' · '+new Date(version.created_at).toLocaleString('de-DE',{timeZone:'Europe/Berlin'})}
+async function lock(){
+ session++;const oldToken=token;token=null;refreshToken=null;expiresAt=0;db=null;version=null;editing=null;mode=0;busy=false;clearTimeout(idleTimer);
+ for(const id of ['days','months','history'])$(id).replaceChildren();
+ for(const id of ['search','editName','password'])$(id).value='';
+ for(const id of ['latest','total','dupeText','backupInfo','saveStatus'])$(id).textContent='';
+ for(const d of [$('editDlg'),$('backupDlg')])if(d.open)d.close();
+ $('app').hidden=true;$('gate').hidden=false;$('toast').hidden=true;err('gateError','');gateInfo('');$('loginBtn').disabled=$('registerBtn').disabled=false;
+ if(oldToken)fetch(API+'/auth/v1/logout?scope=local',{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+oldToken},cache:'no-store',credentials:'omit'}).catch(()=>{});
+}
+function loginBusy(v){busy=v;$('loginBtn').disabled=$('registerBtn').disabled=v}
+$('loginForm').onsubmit=async e=>{e.preventDefault();if(busy)return;loginBusy(true);err('gateError','');gateInfo('');const started=session;
+ try{const x=await request('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email:$('email').value.trim(),password:$('password').value})});if(started!==session)return;setSession(x);let r=await loadLatest();if(started!==session)return;openApp(r.data,r.row)}catch(e){if(started===session){token=null;refreshToken=null;err('gateError',e.message)}}finally{if(started===session)loginBusy(false)}
+};
+$('registerBtn').onclick=async()=>{if(busy)return;const email=$('email').value.trim(),password=$('password').value;if(!$('email').checkValidity()||password.length<12){err('gateError','Gib eine gültige E-Mail-Adresse und ein Passwort mit mindestens 12 Zeichen ein.');return}
+ if(!confirm('Persönlichen Zugang mit dieser E-Mail-Adresse einrichten?'))return;
+ loginBusy(true);err('gateError','');gateInfo('');const started=session;
+ try{const x=await request('/auth/v1/signup?redirect_to='+encodeURIComponent(location.origin+location.pathname),{method:'POST',body:JSON.stringify({email,password})});if(started!==session)return;$('password').value='';if(x?.access_token||x?.session?.access_token){setSession(x);const r=await loadLatest();if(started!==session)return;openApp(r.data,r.row)}else{gateInfo('Wenn die Registrierung erfolgreich war, kommt eine Bestätigungs-E-Mail. Bitte auch im Spam-Ordner nachsehen. Link öffnen, dann hier mit deinem Passwort anmelden.')}}
+ catch(e){if(started===session){token=null;refreshToken=null;err('gateError',e.message)}}finally{if(started===session)loginBusy(false)}
+};
+function clearAuthFragment(){if(location.hash){history.replaceState(null,'',location.pathname+location.search);gateInfo('Nach der E-Mail-Bestätigung kannst du dich mit deinem Passwort anmelden.')}}
+clearAuthFragment();
+function norm(s){return s.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/ß/g,'ss').replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
+function compact(s){return norm(s).replace(/ /g,'')}
+function distance(a,b){let r=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let p=r[0];r[0]=i;for(let j=1;j<=b.length;j++){let t=r[j];r[j]=Math.min(r[j]+1,r[j-1]+1,p+(a[i-1]!==b[j-1]));p=t}}return r[b.length]}
+function matches(name,excluded){
+ let n=compact(name),nt=norm(name).split(' ').sort().join(' ');if(n.length<3)return [];
+ return keys.flatMap(k=>db.days[k].map((v,i)=>({k,i,v}))).filter(x=>{
+  if(excluded&&x.k===excluded.k&&x.i===excluded.i)return false;
+  const t=compact(x.v),tt=norm(x.v).split(' ').sort().join(' ');
+  return t===n||tt===nt||(Math.min(n.length,t.length)>=7&&Math.abs(n.length-t.length)<=2&&distance(n,t)<=Math.max(1,Math.floor(Math.max(n.length,t.length)*.13)));
+ });
+}
+function displayDate(k){return k==='29.02.'&&new Date(db.year,1,29).getMonth()!==1?k+' · Schaltjahr':k}
+function render(){
+ if(!db)return;touch();$('headerYear').textContent=db.year;$('year').value=db.year;$('latest').textContent=db.last||'Noch kein neuer Eintrag';$('total').textContent=summary(db).toLocaleString('de-DE')+' Namenseinträge · privater Dauerkalender';
+ $('months').replaceChildren();months.forEach((v,i)=>{const a=button('',()=>go(i+1),'month'+(mode===i+1?' active':''));a.append(el('strong','',v),el('small','',keys.filter(k=>Number(k.slice(3,5))===i+1).reduce((s,k)=>s+db.days[k].length,0)+' Einträge'));$('months').append(a)});
+ $('reviews').textContent='Offene Prüfungen ('+Object.keys(db.notes).length+')';$('detail').hidden=!mode;$('days').replaceChildren();if(!mode)return;
+ let dates=keys,hint='',title='';
+ if(typeof mode==='number'){title=months[mode-1]+' '+db.year;dates=keys.filter(k=>+k.slice(3,5)===mode&&(k!=='29.02.'||new Date(db.year,1,29).getMonth()===1));hint='Jeder Tag ist einzeln kopierbar.'}
+ else if(mode==='reviews'){title='Offene Prüfungen';dates=keys.filter(k=>db.notes[k]);hint='Unklare Originalnamen bleiben unverändert markiert, bis du sie bestätigst.'}
+ else if(mode==='search'){const s=$('search').value.trim(),n=norm(s);title='Suchergebnisse';dates=keys.filter(k=>k.includes(s)||n&&db.days[k].some(x=>norm(x).includes(n)));hint=dates.length+' passende Tage'}
+ else if(mode==='dupes'){const map=new Map();for(const k of keys)for(const n of db.days[k]){const q=compact(n);if(!map.has(q))map.set(q,[]);map.get(q).push({k,n})}const dup=[...map.values()].filter(g=>g.length>1);title='Gleichlautende Namen';dates=[...new Set(dup.flatMap(g=>g.map(x=>x.k)))].sort((a,b)=>keys.indexOf(a)-keys.indexOf(b));hint=dup.length+' Namensgruppen. Nichts wird automatisch gelöscht. Prüfe zusätzlich ähnliche Schreibweisen beim Eintragen.'}
+ $('detailTitle').textContent=title;$('detailHint').textContent=hint;if(!dates.length)$('days').append(el('p','muted','Keine passenden Einträge.'));
+ for(const k of dates)renderDay(k);
+}
+function go(m){mode=m;if(m!=='search')$('search').value='';render();if(m)$('detail').scrollIntoView({behavior:'smooth',block:'start'});else window.scrollTo({top:0,behavior:'smooth'})}
+function renderDay(k){
+ const card=el('article','day'),top=el('div','daytop');top.append(el('strong','',displayDate(k)));const buttons=el('div','actions');let c=button('Kopieren',()=>copyDay(k));c.disabled=!db.days[k].length;buttons.append(c,button('＋ Name',()=>edit(k)));top.append(buttons);card.append(top);
+ if(db.admins[k])card.append(el('div','admin','★ Admin-Spezial · '+db.admins[k]+' · 07:30'));
+ for(let i=0;i<db.days[k].length;i++){let n=db.days[k][i],r=el('div','name-row');r.append(el('span','',n),button('Bearbeiten',()=>edit(k,i)));card.append(r)}
+ if(!db.days[k].length)card.append(el('p','emptymsg','Keine Namen eingetragen.'));
+ if(db.notes[k]){const n=el('div','note');n.append(el('div','',db.notes[k]),button('Als geprüft markieren',async()=>{if(!confirm('Diese Tagesliste als geprüft markieren?'))return;await commit(d=>{delete d.notes[k]})}));card.append(n)}
+ $('days').append(card)
+}
+async function copyDay(k){const s=[k,...db.days[k]].join('\n');try{await navigator.clipboard.writeText(s);msg('Kopiert ✓')}catch{let t=el('textarea');t.value=s;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();try{if(!document.execCommand('copy'))throw Error();msg('Kopiert ✓')}catch{prompt('Bitte den Text kopieren:',s)}finally{t.remove()}}}
+function edit(k,i){if(busy)return;editing=i===undefined?null:{k,i};$('editTitle').textContent=editing?'Geburtstag bearbeiten':'Geburtstag eintragen';$('editDate').value=k||'01.01.';$('editName').value=editing?db.days[k][i]:'';$('remove').hidden=!editing;$('allowDupe').checked=false;err('editError','');refreshMatches();$('editDlg').showModal();$('editName').focus()}
+function refreshMatches(){const n=$('editName').value.trim(),m=n&&db?matches(n,editing):[];$('dupeWarn').hidden=!m.length;$('dupeText').textContent=m.slice(0,10).map(x=>x.k+' – '+x.v).join('\n');$('allowDupe').checked=false;return m}
+$('editName').oninput=refreshMatches;$('editDate').onchange=refreshMatches;
+$('editForm').onsubmit=async e=>{e.preventDefault();if(busy||!db)return;const n=$('editName').value.trim(),k=$('editDate').value,old=editing?{...editing}:null;
+ if(!n){err('editError','Bitte einen Namen eingeben.');return;}
+ if(old&&old.k===k&&db.days[k][old.i]===n){$('editDlg').close();msg('Keine Änderung – keine neue Sicherung.');return;}
+ const m=matches(n,old);if(m.length&&!$('allowDupe').checked){err('editError','Bitte mögliche Doppeleinträge erst prüfen und ausdrücklich bestätigen.');return;}
+ const ok=await commit(d=>{if(old){if(old.k===k)d.days[k][old.i]=n;else{d.days[old.k].splice(old.i,1);d.days[k].push(n)}if(d.last===db.days[old.k][old.i]+' · '+old.k)d.last=n+' · '+k;}else{d.days[k].push(n);d.last=n+' · '+k}});if(ok)$('editDlg').close();
+};
+$('remove').onclick=async()=>{if(!editing||!db||busy)return;const {k,i}=editing,n=db.days[k][i];if(!confirm(n+' am '+k+' wirklich aus dem Kalender entfernen?'))return;const ok=await commit(d=>{d.days[k].splice(i,1);if(d.last===n+' · '+k)d.last='Letzter neuer Eintrag entfernt.'});if(ok)$('editDlg').close()};
+$('editCancel').onclick=()=>$('editDlg').close();
+
+async function commit(change,reason='Kalender geändert'){
+ if(!db||busy)return false;busy=true;const started=session;
+ try{const next=structuredClone(db);change(next);if(JSON.stringify(next)===JSON.stringify(db)){msg('Keine Änderung – keine neue Sicherung.');return true}
+ const r=await request('/rest/v1/calendar_versions',{method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify({revision:Number(version.revision)+1,calendar:safeDb(next),change_reason:reason})},true);
+ if(started!==session||!db)return false;if(!r?.length)throw Error('Speicherung nicht bestätigt.');
+ db=safeDb(r[0].calendar);version=r[0];mode=0;$('search').value='';render();updateStatus();window.scrollTo({top:0,behavior:'smooth'});msg('Änderung und Backup gespeichert ✓');return true;
+ }catch(e){if(started===session){msg('Nicht gespeichert: '+e.message);if($('editDlg').open)err('editError','Nicht gespeichert: '+e.message);}return false}
+ finally{if(started===session)busy=false}
+}
+function saveFile(row){const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify({format:'fcb-calendar-backup-1',revision:row.revision,savedAt:row.created_at,calendar:row.calendar},null,2)],{type:'application/json'}));a.href=url;a.download='FCB_Backup_V'+row.revision+'_Privat.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+async function oldVersion(n){const r=await request('/rest/v1/calendar_versions?select=revision,calendar,created_at,change_reason&revision=eq.'+encodeURIComponent(n),{},true);if(r?.length!==1)throw Error('Sicherung nicht gefunden.');return r[0]}
+async function showBackups(){
+ if(!db||busy)return;const started=session;$('history').replaceChildren();$('backupInfo').textContent='Aktuell: Version '+version.revision+' · '+new Date(version.created_at).toLocaleString('de-DE',{timeZone:'Europe/Berlin'});$('backupDlg').showModal();$('history').append(el('p','muted','Sicherungen werden geladen …'));
+ try{const rows=await request('/rest/v1/calendar_versions?select=revision,created_at,change_reason&order=revision.desc&limit=100',{},true);if(started!==session||!db)return;$('history').replaceChildren();
+ for(const v of rows.filter(x=>x.revision!==version.revision)){const r=el('div','histrow'),left=el('div');left.append(el('strong','','V'+v.revision),el('div','fine',new Date(v.created_at).toLocaleString('de-DE',{timeZone:'Europe/Berlin'})));r.append(left,button('Download',async()=>{try{if(started!==session)return;const old=await oldVersion(v.revision);if(started===session)saveFile(old)}catch(e){msg(e.message)}}),button('Wiederherstellen',async()=>{if(!confirm('Version '+v.revision+' als neuen Stand übernehmen? Die bisherige Version bleibt gesichert.'))return;try{const old=await oldVersion(v.revision);if(started!==session)return;const ok=await commit(d=>Object.assign(d,safeDb(old.calendar)),'Version '+v.revision+' wiederhergestellt');if(ok)$('backupDlg').close()}catch(e){msg(e.message)}}));$('history').append(r)}
+ if(!$('history').children.length)$('history').append(el('p','muted','Noch keine älteren Stände.'));
+ if(rows.length===100)$('history').append(el('p','fine','Die 100 neuesten Versionen werden angezeigt; ältere bleiben in der Datenbank.'));
+ }catch(e){if(started===session){$('history').replaceChildren(el('p','muted',e.message))}}
+}
+$('backupOpen').onclick=showBackups;$('download').onclick=()=>{if(db&&version&&confirm('Privates Backup mit Geburtstagsdaten auf diesem Gerät speichern?'))saveFile(version)};$('backupClose').onclick=()=>$('backupDlg').close();
+$('refresh').onclick=async()=>{if(!db||busy)return;busy=true;const started=session;try{let r=await loadLatest();if(started===session){openApp(r.data,r.row);msg('Aktueller Stand geladen.')}}catch(e){if(started===session)msg(e.message)}finally{if(started===session)busy=false}};
+$('addHome').onclick=()=>edit('01.01.');$('lock').onclick=lock;$('backHome').onclick=$('bottomHome').onclick=()=>go(0);
+$('search').oninput=()=>{mode=$('search').value.trim()?'search':0;render()};
+$('reviews').onclick=()=>go('reviews');$('dupes').onclick=()=>go('dupes');
+for(const k of keys){const o=el('option','',k);o.value=k;$('editDate').append(o)}
+for(let y=2027;y<=2100;y++){const o=el('option','',String(y));o.value=y;$('year').append(o)}
+$('year').onchange=()=>{let y=+$('year').value;commit(d=>d.year=y).then(ok=>{if(!ok&&db)$('year').value=db.year})};
+for(const ev of ['pointerdown','keydown','touchstart'])document.addEventListener(ev,()=>{if(db)touch()},{passive:true});
+
+</script>
+</body></html>
